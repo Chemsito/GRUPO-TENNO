@@ -260,6 +260,7 @@
       {name:'BOCATTO',color:'242,196,109'},
       {name:'COLISEO STICKMAN',color:'192,123,255'}
     ];
+    const coreLogo=new Image();coreLogo.src='assets/grupo-tenno-mark.svg';
     const packets=Array.from({length:small?8:14},()=>({l:(Math.random()*links.length)|0,p:Math.random(),s:.006+Math.random()*.01}));
 
     let W=0,H=0,R=0,cx=0,cy=0,dpr=1;
@@ -331,8 +332,9 @@
       /* núcleo */
       ctx.fillStyle='rgba(8,14,26,.9)';ctx.strokeStyle='rgba(95,243,255,.75)';ctx.lineWidth=1.2;
       ctx.beginPath();ctx.arc(cx,cy,R*.2,0,Math.PI*2);ctx.fill();ctx.stroke();
-      ctx.fillStyle='#eaf1fb';ctx.font=`600 ${Math.round(R*.15)}px Geist, system-ui, sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';
-      ctx.fillText('GT',cx,cy+1);
+      if(coreLogo.complete&&coreLogo.naturalWidth){const ls=R*.3;ctx.drawImage(coreLogo,cx-ls/2,cy-ls/2,ls,ls);}
+      else{ctx.fillStyle='#eaf1fb';ctx.font=`600 ${Math.round(R*.15)}px Geist, system-ui, sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('GT',cx,cy+1);}
+      ctx.textAlign='center';ctx.textBaseline='middle';
 
       /* marcas en órbita, con enlace al núcleo */
       const fs=small?9.5:11;
