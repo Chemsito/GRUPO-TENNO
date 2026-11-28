@@ -231,7 +231,7 @@
     }
   }
 
-  /* Núcleo 3D del hero: esfera de nodos con las 4 marcas en órbita */
+  /* Núcleo 3D del hero: esfera de nodos con las marcas en órbita */
   const canvas=document.querySelector('.core-canvas');
   const ctx=canvas&&canvas.getContext&&canvas.getContext('2d');
   if(ctx){
@@ -257,7 +257,8 @@
       {name:'MISTI GLASS',color:'255,138,76'},
       {name:'RESERVA AQUERIS',color:'255,93,122'},
       {name:'KANTU FLORAL',color:'255,158,192'},
-      {name:'BOCATTO',color:'242,196,109'}
+      {name:'BOCATTO',color:'242,196,109'},
+      {name:'COLISEO STICKMAN',color:'192,123,255'}
     ];
     const packets=Array.from({length:small?8:14},()=>({l:(Math.random()*links.length)|0,p:Math.random(),s:.006+Math.random()*.01}));
 
@@ -337,7 +338,7 @@
       const fs=small?9.5:11;
       ctx.font=`500 ${fs}px "Geist Mono", ui-monospace, monospace`;
       brands.forEach((b,i)=>{
-        const a=rotY*.55+i*Math.PI/2;
+        const a=rotY*.55+i*Math.PI*2/brands.length;
         const q=rot({x:Math.cos(a)*orbitR,y:0,z:Math.sin(a)*orbitR},0,orbitTilt);
         const alpha=q.z>.2?.4:1;
         const lg=ctx.createLinearGradient(cx,cy,q.x,q.y);
