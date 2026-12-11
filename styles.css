@@ -295,6 +295,13 @@ abbr[title]{text-decoration:underline dotted;text-underline-offset:3px;cursor:he
 .profile>div:first-child{border-top:0}
 .profile dt{font:500 11px/1.6 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}
 .profile dd{margin:0;color:#d5deea;font-size:16px}
+.profile>.profile-tools{grid-template-columns:1fr;gap:10px}
+.profile-tools dd p{margin:0 0 14px}
+.toolset{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.toolset li{display:grid;gap:7px}
+.toolset-k{font:500 10.5px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8fa0b8}
+.toolset-v{display:flex;flex-wrap:wrap;gap:6px}
+.toolset-v i{font-style:normal;padding:6px 10px;border-radius:999px;border:1px solid rgba(95,243,255,.22);background:rgba(95,243,255,.05);color:#d5f6ff;font-size:13px;line-height:1.1;white-space:nowrap}
 .founder-copy>p{color:#b9c5d6;margin:0 0 28px}
 .founder-links{display:flex;gap:12px;flex-wrap:wrap}
 
