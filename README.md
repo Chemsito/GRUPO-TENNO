@@ -19,4 +19,4 @@ Publicado en GitHub Pages: https://chemsito.github.io/GRUPO-TENNO/
 | `sitemap.xml`, `robots.txt` | Indexación. |
 | `assets/` | Logos, foto del fundador, imagen Open Graph e iconos. `assets/soluciones/` tiene las imágenes de cada servicio. |
 
-El sitio es estático: no requiere compilación. Para verlo en local basta con servir la carpeta, por ejemplo `npx serve .`.
+El sitio es estático: no requiere compilación. Para verlo en local basta con servir la carpeta, por ejemplo, `npx serve .`.
