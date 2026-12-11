@@ -2,7 +2,7 @@
 
 Sitio web corporativo e informativo de **Grupo Tenno** — *Diferentes marcas, una misma visión.*
 
-Grupo Tenno centraliza la dirección, administración y crecimiento de las marcas **Vidriería Misti Glass**, **Reserva Aqueris**, **Kantu Floral**, **Bocatto** y **Coliseo Stickman** (juego interactivo en TikTok LIVE), integrando gestión, supervisión, logística, ventas, finanzas, marketing, innovación y soporte.
+Grupo Tenno centraliza la dirección, administración y crecimiento de las marcas **Vidriería Misti Glass**, **Reserva Aqueris**, **Kantu Floral**, **Bocatto**, **Coliseo Stickman** (juego interactivo en TikTok LIVE), **EmTri Store** (figuras de anime y merch) y **Architecture Design** (editor de láminas de arquitectura), integrando gestión, supervisión, logística, ventas, finanzas, marketing, innovación y soporte.
 
 Con **Grupo Tenno Soluciones** también vende servicios: dashboards en Power BI, sistemas en Excel, páginas web, tiendas online, aplicaciones a medida, automatización, juegos para TikTok LIVE, VTubers, prototipos de videojuegos, logos, renders 3D, modelado de terrenos, asesoría universitaria y guías digitales.
 

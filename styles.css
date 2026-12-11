@@ -255,6 +255,7 @@ abbr[title]{text-decoration:underline dotted;text-underline-offset:3px;cursor:he
 .brand-links a{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;border:1px solid var(--line-2);font-size:13.5px;font-weight:550;color:#dbe4f0;transition:border-color .25s,background .25s,color .25s}
 .brand-links a:hover{border-color:var(--tone);background:color-mix(in srgb,var(--tone) 14%,transparent);color:#fff}
 .brand-gt .brand-logo{background:#04060a;padding:8px;object-fit:contain}
+.brand-logo-dark{background:#0a101b}
 .brand-next .brand-inner{border-style:dashed;border-color:var(--line-2);background:repeating-linear-gradient(135deg,rgba(95,243,255,.03) 0 10px,transparent 10px 20px),rgba(8,12,22,.6);gap:10px}
 .brand-next .brand-inner::after{display:none}
 .next-slot{display:grid;place-items:center;width:76px;height:76px;margin-bottom:14px;border-radius:18px;border:1px dashed var(--cyan);color:var(--cyan);font-size:34px;font-weight:300;animation:pulse-slot 2.8s ease-in-out infinite}
