@@ -258,7 +258,9 @@
       {name:'RESERVA AQUERIS',color:'255,93,122'},
       {name:'KANTU FLORAL',color:'255,158,192'},
       {name:'BOCATTO',color:'242,196,109'},
-      {name:'COLISEO STICKMAN',color:'192,123,255'}
+      {name:'COLISEO STICKMAN',color:'192,123,255'},
+      {name:'EMTRI STORE',color:'77,163,255'},
+      {name:'ARCHITECTURE DESIGN',color:'167,139,250'}
     ];
     const coreLogo=new Image();coreLogo.src='assets/grupo-tenno-mark.svg';
     const packets=Array.from({length:small?8:14},()=>({l:(Math.random()*links.length)|0,p:Math.random(),s:.006+Math.random()*.01}));
